@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173d2b">
+<title>সুন্নাহ শপ | বিশুদ্ধ ও মানসম্মত ড্রাই ফুড</title>
+<style>
+:root{--green:#173d2b;--green2:#24563d;--gold:#d9a441;--cream:#fffaf0;--ink:#1e2b22;--muted:#66736a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.top{background:var(--green);color:#fff;text-align:center;padding:8px 12px;font-size:13px}
+header{background:var(--cream);position:sticky;top:0;z-index:5;border-bottom:1px solid #eee3cf}
+.nav{max-width:1120px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;color:var(--green);font-size:23px}
+.logo{width:42px;height:42px;border-radius:50%;background:var(--green);color:#f8d98f;display:grid;place-items:center;font-size:23px}
+nav{display:flex;gap:22px;font-size:14px;font-weight:650}.cartbtn,.btn{border:0;border-radius:999px;background:var(--green);color:white;padding:12px 18px;font-weight:750;cursor:pointer}
+.hero{background:linear-gradient(110deg,#173d2b 0%,#24563d 60%,#3c704d 100%);color:white}
+.hero-inner{max-width:1120px;margin:auto;padding:66px 20px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.eyebrow{color:#f3d18b;font-weight:800;letter-spacing:.5px}.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.2;margin:12px 0}.hero p{color:#e5eee6;line-height:1.9;max-width:570px}
+.hero .btn{background:var(--gold);color:#17291d;margin-top:12px}.hero-art{min-height:260px;border:1px solid #ffffff35;border-radius:28px;background:radial-gradient(circle at 50% 40%,#e6bd6b 0 8%,transparent 9%),radial-gradient(ellipse at 30% 55%,#a85b2b 0 12%,transparent 13%),radial-gradient(ellipse at 70% 58%,#d7a44c 0 14%,transparent 15%),radial-gradient(ellipse at 50% 75%,#7c4a2b 0 17%,transparent 18%),#ffffff12;display:grid;place-items:center;font-size:86px}
+.wrap{max-width:1120px;margin:auto;padding:48px 20px}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:30px;color:var(--green);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid #eee8dc;border-radius:18px;overflow:hidden;background:white;box-shadow:0 6px 22px #193d2b0a}
+.product-img{height:175px;display:grid;place-items:center;font-size:72px;background:linear-gradient(135deg,#fff6e3,#f2e4c8)}
+.card-body{padding:17px}.card h3{margin:0 0 6px;color:var(--green);font-size:19px}.desc{font-size:13px;color:var(--muted);min-height:40px}.price{font-size:20px;font-weight:900;color:#a66d17;margin:12px 0}.card .btn{width:100%;border-radius:10px}
+.features{background:var(--cream)}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:20px;background:#fff;border-radius:15px;text-align:center}.feature b{display:block;color:var(--green);margin:8px}
+footer{background:#102d20;color:#eaf1eb;padding:35px 20px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.small{color:#c4d1c7;font-size:13px}
+.cart-panel{position:fixed;right:0;top:0;height:100vh;width:min(420px,100%);background:#fff;z-index:20;box-shadow:-10px 0 35px #0002;padding:22px;transform:translateX(110%);transition:.25s;overflow:auto}.cart-panel.open{transform:translateX(0)}.cart-head{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:#eee;border-radius:50%;width:36px;height:36px;font-size:20px;cursor:pointer}
+.cart-line{display:flex;justify-content:space-between;border-bottom:1px solid #eee;padding:12px 0;gap:10px}.qty button{border:0;padding:5px 9px;border-radius:6px;background:#edf2ed;cursor:pointer}
+.checkout{margin-top:20px;display:grid;gap:10px}.checkout input,.checkout textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:9px;font:inherit}.checkout label{font-size:13px;font-weight:700}.checkout .btn{border-radius:10px}
+.note{font-size:12px;color:var(--muted);line-height:1.6}
+@media(max-width:760px){nav{display:none}.hero-inner{grid-template-columns:1fr;padding:48px 20px}.hero-art{min-height:190px}.products{grid-template-columns:repeat(2,1fr);gap:12px}.product-img{height:130px;font-size:55px}.card-body{padding:12px}.card h3{font-size:16px}.desc{font-size:12px}.feature-grid{grid-template-columns:1fr}.wrap{padding:38px 15px}}
+@media(max-width:420px){.products{grid-template-columns:1fr 1fr}.brand{font-size:19px}.cartbtn{padding:10px 13px}}
+</style>
+</head>
+<body>
+<div class="top">🌿 গুদাম থেকে সরাসরি ডেলিভারি • যত্নসহকারে প্যাকেজিং • সহজ অর্ডার</div>
+<header><div class="nav">
+<a class="brand" href="#"><span class="logo">س</span><span>সুন্নাহ শপ</span></a>
+<nav><a href="#home">হোম</a><a href="#products">পণ্যসমূহ</a><a href="#about">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a></nav>
+<button class="cartbtn" onclick="toggleCart(true)">🛒 কার্ট <span id="count">০</span></button>
+</div></header>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow">বিশুদ্ধতা ও আস্থার প্রতিশ্রুতি</div><h1>প্রতিদিনের পছন্দে<br>সুন্নাহ শপ</h1>
+<p>আমাদের গুদাম থেকে সরাসরি আপনার ঠিকানায় পণ্য পাঠানো হয়। কোনো শোরুমে আসার প্রয়োজন নেই—পছন্দের পণ্য বেছে নিন, অর্ডার করুন এবং ঘরে বসেই গ্রহণ করুন।</p>
+<a class="btn" href="#products">পণ্য দেখুন →</a></div>
+<div class="hero-art" aria-label="ড্রাই ফুডের প্রতীক">🥜</div>
+</div></section>
+<section class="wrap" id="products"><div class="section-head"><h2>আমাদের পণ্যসমূহ</h2><p>প্যাকেটের পরিমাণ বেছে নিয়ে অর্ডার করুন</p></div>
+<div class="products" id="productGrid"></div></section>
+<section class="features" id="about"><div class="wrap"><div class="section-head"><h2>কেন সুন্নাহ শপ?</h2><p>আপনার সন্তুষ্টিই আমাদের অগ্রাধিকার</p></div>
+<div class="feature-grid"><div class="feature"><div style="font-size:32px">🌰</div><b>বাছাই করা পণ্য</b><span class="small">গুদাম থেকে সরাসরি পণ্য সরবরাহ</span></div><div class="feature"><div style="font-size:32px">📦</div><b>যত্নসহকারে প্যাকেজিং</b><span class="small">নিরাপদে পণ্য পৌঁছে দেওয়ার চেষ্টা</span></div><div class="feature"><div style="font-size:32px">🤝</div><b>সহজ অর্ডার</b><span class="small">কার্ট অথবা WhatsApp—দুইভাবেই অর্ডার</span></div></div></div></section>
+<footer id="contact"><div class="foot"><div><div class="brand" style="color:white"><span class="logo">س</span>সুন্নাহ শপ</div><p class="small">বিশুদ্ধ ও মানসম্মত খাবারের বিশ্বস্ত ঠিকানা।</p></div><div><b>যোগাযোগ</b><p class="small">ফোন/WhatsApp: 01767512877<br>সরবরাহ: গুদাম থেকে সরাসরি সারা বাংলাদেশে</p></div></div><p class="small" style="text-align:center;margin:25px 0 0">© 2026 সুন্নাহ শপ। সর্বস্বত্ব সংরক্ষিত।</p></footer>
+<aside class="cart-panel" id="cart"><div class="cart-head"><h2>আপনার কার্ট</h2><button class="close" onclick="toggleCart(false)">×</button></div><div id="cartItems"></div><h3 id="total">মোট: ৳০</h3>
+<form class="checkout" onsubmit="checkout(event)"><h3>অর্ডারের তথ্য</h3>
+<label>আপনার নাম</label><input id="customer" required placeholder="নাম লিখুন">
+<label>মোবাইল নম্বর</label><input id="phone" required type="tel" placeholder="01XXXXXXXXX">
+<label>ডেলিভারির ঠিকানা</label><textarea id="address" required rows="2" placeholder="সম্পূর্ণ ঠিকানা লিখুন"></textarea>
+<label>পেমেন্ট পদ্ধতি</label><select id="payment" required style="width:100%;padding:12px;border:1px solid #ddd;border-radius:9px;font:inherit"><option value="">পেমেন্ট পদ্ধতি বেছে নিন</option><option>ক্যাশ অন ডেলিভারি</option><option>bKash</option><option>Nagad</option><option>Rocket</option><option>উপায় (Upay)</option></select>
+<label>পেমেন্ট নম্বর / ট্রানজ্যাকশন আইডি (প্রযোজ্য হলে)</label><input id="trx" placeholder="পেমেন্ট করলে নম্বর বা TrxID লিখুন">
+<button class="btn" type="submit">অর্ডার নিশ্চিত করুন</button>
+<button class="btn" type="button" style="background:#238b50" onclick="whatsappOrder()">WhatsApp-এ অর্ডার করুন</button>
+<p class="note">নোট: পণ্যের দাম এখনো নির্ধারণ করা হয়নি। অর্ডার পাঠালে WhatsApp-এ দাম নিশ্চিত করা হবে। অনলাইন অর্ডার গ্রহণ/সংরক্ষণের জন্য একটি সার্ভার বা অর্ডার ম্যানেজমেন্ট সংযোগ লাগবে। আপাতত অর্ডার WhatsApp বার্তা হিসেবে পাঠানোর ব্যবস্থা রাখা হয়েছে।</p></form></aside>
+<script>
+const products=[
+{name:"খাঁটি মধু",desc:"গুদাম থেকে সরাসরি সরবরাহ",variants:["২৫০ গ্রাম","৫০০ গ্রাম","১ কেজি"],emoji:"🍯"},
+{name:"মধুময় বাদাম",desc:"মধুর স্বাদে তৈরি সুস্বাদু বাদাম",variants:["২৫০ গ্রাম","৫০০ গ্রাম"],emoji:"🥜"},
+{name:"খেজুর",desc:"বাছাই করা মানসম্মত খেজুর",variants:["৫০০ গ্রাম","১ কেজি"],emoji:"🌴"}
+];
+let cart={};
+const taka=n=>"৳"+n.toLocaleString("bn-BD");
+function renderProducts(){document.getElementById("productGrid").innerHTML=products.map((p,i)=>`<article class="card"><div class="product-img">${p.emoji}</div><div class="card-body"><h3>${p.name}</h3><div class="desc">${p.desc}</div><label style="display:block;font-size:13px;font-weight:700;margin:10px 0 5px">প্যাকেটের পরিমাণ</label><select id="variant-${i}" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px;font:inherit">${p.variants.map(v=>`<option>${v}</option>`).join("")}</select><div class="price">দাম শীঘ্রই জানানো হবে</div><button class="btn" onclick="add(${i})">কার্টে যোগ করুন</button></div></article>`).join("")}
+function add(i){const variant=document.getElementById("variant-"+i).value;const key=i+"|"+variant;cart[key]=(cart[key]||0)+1;renderCart();toggleCart(true)}
+function change(key,d){cart[key]+=d;if(cart[key]<=0)delete cart[key];renderCart()}
+function renderCart(){let entries=Object.entries(cart);document.getElementById("count").textContent=entries.reduce((s,[k,q])=>s+q,0).toLocaleString("bn-BD");document.getElementById("cartItems").innerHTML=entries.length?entries.map(([key,q])=>{let [i,variant]=key.split("|");return `<div class="cart-line"><div><b>${products[i].name}</b><br><small>${variant} • দাম পরে নিশ্চিত হবে</small></div><div class="qty"><button onclick="change('${key}',-1)">−</button> ${q} <button onclick="change('${key}',1)">+</button></div></div>`}).join(""):"<p>আপনার কার্ট এখনো খালি।</p>";document.getElementById("total").textContent=entries.length?"মোট দাম অর্ডার নিশ্চিত করার আগে জানিয়ে দেওয়া হবে।":"মোট: ৳০"}
+function toggleCart(open){document.getElementById("cart").classList.toggle("open",open)}
+function orderText(){let entries=Object.entries(cart);if(!entries.length){alert("আগে কার্টে পণ্য যোগ করুন");return null}let lines=entries.map(([key,q])=>{let [i,variant]=key.split("|");return `${products[i].name} (${variant}) × ${q}`});return `আসসালামু আলাইকুম, সুন্নাহ শপ।\\nআমি নিচের পণ্যগুলো অর্ডার করতে চাই:\\n${lines.join("\\n")}\\nদাম অনুগ্রহ করে নিশ্চিত করবেন।\\nনাম: ${document.getElementById("customer").value}\\nমোবাইল: ${document.getElementById("phone").value}\\nঠিকানা: ${document.getElementById("address").value}\\nপেমেন্ট পদ্ধতি: ${document.getElementById("payment").value}\\nপেমেন্ট নম্বর/TrxID: ${document.getElementById("trx").value || "প্রযোজ্য নয়"}`}
+function whatsappOrder(){let t=orderText();if(!t)return;const number="8801767512877";window.open("https://wa.me/"+number+"?text="+encodeURIComponent(t),"_blank")}
+function checkout(e){e.preventDefault();whatsappOrder()}
+renderProducts();renderCart();
+</script>
+</body></html>
